@@ -19,6 +19,7 @@ Food Rescue Hub is a Full Stack Web Application developed to reduce food wastage
 
 ### Backend
 - Node.js
+- Express.js
 
 ### Database
 - MySQL
